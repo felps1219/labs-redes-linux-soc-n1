@@ -1,0 +1,19 @@
+Jan 15 02:10:10 srv-lab01 sshd[2100]: Failed password for invalid user admin from 203.0.113.45 port 50100 ssh2
+Jan 15 02:10:15 srv-lab01 sshd[2101]: Failed password for root from 203.0.113.45 port 50101 ssh2
+Jan 15 02:11:20 srv-lab01 sshd[2102]: Failed password for invalid user teste from 203.0.113.45 port 50102 ssh2
+Jan 15 02:11:25 srv-lab01 sshd[2103]: Failed password for invalid user admin from 203.0.113.45 port 50103 ssh2
+Jan 15 02:12:30 srv-lab01 sshd[2104]: Failed password for root from 203.0.113.45 port 50104 ssh2
+Jan 15 02:12:35 srv-lab01 sshd[2105]: Failed password for invalid user oracle from 203.0.113.45 port 50105 ssh2
+Jan 15 02:13:40 srv-lab01 sshd[2106]: Failed password for invalid user admin from 203.0.113.45 port 50106 ssh2
+Jan 15 02:13:45 srv-lab01 sshd[2107]: Failed password for root from 203.0.113.45 port 50107 ssh2
+Jan 15 03:00:12 srv-lab01 sshd[2120]: Failed password for analista from 198.51.100.23 port 40200 ssh2
+Jan 15 03:01:12 srv-lab01 sshd[2121]: Failed password for analista from 198.51.100.23 port 40201 ssh2
+Jan 15 03:02:12 srv-lab01 sshd[2122]: Failed password for analista from 198.51.100.23 port 40202 ssh2
+Jan 15 03:03:40 srv-lab01 sshd[2124]: Accepted password for analista from 198.51.100.23 port 40210 ssh2
+Jan 15 08:01:05 srv-lab01 sshd[2130]: Accepted publickey for suporte from 192.0.2.10 port 51022 ssh2
+Jan 15 08:45:19 srv-lab01 sshd[2131]: Failed password for suporte from 192.0.2.10 port 51030 ssh2
+Jan 15 08:45:31 srv-lab01 sshd[2132]: Accepted password for suporte from 192.0.2.10 port 51030 ssh2
+Jan 15 11:20:07 srv-lab01 sshd[2140]: Failed password for root from 203.0.113.45 port 52000 ssh2
+Jan 15 11:21:07 srv-lab01 sshd[2141]: Failed password for root from 203.0.113.45 port 52001 ssh2
+Jan 15 11:22:07 srv-lab01 sshd[2142]: Failed password for root from 203.0.113.45 port 52002 ssh2
+Jan 15 11:23:07 srv-lab01 sshd[2143]: Failed password for root from 203.0.113.45 port 52003 ssh2
